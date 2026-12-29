@@ -1,0 +1,33 @@
+{
+ "lang": "en",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0c2340",
+ "theme_color": "#0c2340",
+ "name": "Raizo Badminton Academy (Demo)",
+ "short_name": "Raizo Demo",
+ "description": "Attendance, receipts and report cards for Raizo parents.",
+ "id": "./my/",
+ "start_url": "./my/",
+ "scope": "./",
+ "icons": [
+  {
+   "src": "icons/app-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/app-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/app-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

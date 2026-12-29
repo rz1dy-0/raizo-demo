@@ -1,0 +1,32 @@
+{
+ "lang": "en",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0c2340",
+ "theme_color": "#0c2340",
+ "name": "Raizo Admin (Demo)",
+ "short_name": "Raizo Admin Demo",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "icons": [
+  {
+   "src": "../icons/admin-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icons/admin-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../icons/admin-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
